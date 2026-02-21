@@ -1,0 +1,18 @@
+class Bank:
+    def __init__(self , mijoz_name , mijoz_balans):
+        self.name = mijoz_name
+        self.__balans = mijoz_balans
+
+    def add_summa(self,miqdori):
+        self.__balans = self.__balans + miqdori
+        print("Pul muvaffaqiyqtli qoshildi")
+    def withdraw(self , miqdori):
+        self.__balans -=miqdori
+        print(f"hisobingizda {miqdori} cha pul yechildi.")
+
+    def info(self):
+        print(f"Hurmatli {self.name} sizning hisobingizda hozircha {self.__balans} cha pul bor")
+
+mijoz1 = Bank("Maftuna" , 12000000)
+mijoz1.add_summa(5000000)
+mijoz1.info()
